@@ -1,0 +1,1040 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+    /* background-color: #e5ff72; */
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+    background: #fff;
+    color: #030303;
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button,
+input,
+textarea {
+    font: inherit;
+}
+.mainBody{
+    position: relative;
+    min-height: 100vh;
+}
+.nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    top: 1px;
+    height: 110px;
+    margin: 2px 67px 0px 67px;
+    background-color: #ffffff9c;
+    z-index: 20;
+
+}
+.logo{
+    width: 170px;
+    height: 49px;
+    margin-right: 100px;
+    margin-bottom: 40px;
+}
+
+.menuItem{
+    font-size: 21px;
+    font-weight: 600;
+    margin-right: 100px;
+    cursor: pointer;
+}
+.home{
+    margin: 0px 15px 0px 0px;
+}
+.beyond{
+    margin: 0px 0px 0px 15px;
+}
+.lgn{
+    padding: 10px 15px 10px 15px;
+    border: 2px solid #000;
+    border-radius: 8px;
+    background-color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+}
+.discord1{
+    padding: 10px 15px 10px 15px;
+    background-color: #FFD600;
+    font-weight: 600;
+    border: none;
+    border-radius: 10px;
+    margin-left: 8px;
+    cursor: pointer;
+}
+.firstSection{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex-direction: row;
+
+}
+.leftContent{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height:auto;
+    width: 43vw;
+    margin-top: 45px; 
+    position: relative;
+    margin-left: 80px;
+
+}
+
+.forWhom{
+    font-size: 1.35rem;
+    font-style: italic;
+    transform: rotate(-2.5deg);
+    margin-bottom: 24px;
+}
+
+.name1{
+    font-size: 9.5rem;
+    font-weight: 500;
+    line-height: 1;
+    transform: rotate(-2.5deg);
+    font-family: "Anton", sans-serif;
+    letter-spacing: 13px;
+      white-space: nowrap;
+}
+
+.name2{
+    font-size: 10.5rem;
+    font-weight: 500;
+    color: #1E40FF;
+    line-height: 0.9;
+    transform: rotate(-2.5deg);
+    font-family: "Anton", sans-serif;
+    letter-spacing: 13px;
+    margin-top: 5px;
+}
+.underline1{
+    width: 150px;
+    position: relative;
+    bottom: 30px;
+}
+.crown1{
+    position: absolute;
+    top: 125px;
+    left: 660px;
+}
+.build{
+    font-size: 1.8rem;
+    margin-left: -25px;
+    margin-top: 25px;
+
+}
+.skill{
+    background-color: #ffda21;
+    /* padding: 0.4px; */
+}
+.cont2{
+    display: flex;
+    align-items: center;
+    margin-top: 40px;
+}
+.exploreCourse{
+    font-size: 25px;
+    margin-right: 20px;
+    background-color: #FFD600;
+    border-radius: 10px;
+    font-weight: 600;
+    height: 70px;
+    padding: 7px 15px 7px 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.joinDiscord{
+    font-size: 23px;
+     margin-left: 5px;
+     border: 1px solid #000;
+     border-right: none;
+     height: 70px;
+     padding: 7px 15px 7px 15px;
+     border-radius: 10px 0px 0px 10px;
+     font-weight: 600;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+}
+.blueBox{
+    width: 50px;
+    height: 70px;
+    background: #1E40FF;
+    border: 1px solid #000;
+     border-left: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    flex-shrink: 0;
+    border-radius: 0pc 10px 10px 0px;
+}
+.rightContent{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: calc(100vh-110px);
+    width: 57vw;
+    margin-top: 45px; 
+    position: relative;
+    margin-right: 50px;
+}
+.rightImg{
+    width:70vw;
+    height: 587px;
+}
+.section2{
+    min-height: 100vh;
+    position: relative;
+}
+.why{
+    padding:6.8px 10px;
+    background-color: #FFD600;
+    border-radius: 8px;
+    font-size: 20px;
+    font-family: "Comic Relief", cursive;
+    display: block;
+    width: fit-content;
+    margin: 100px auto;
+}
+.whyStyle{
+    position: absolute;
+    top: -30px;
+    right: 577px;
+    transform: rotate(-22deg);
+}
+.whyStyle img{
+    height: 50px;
+}
+.line1{
+    font-family: "Anton", sans-serif;
+    text-align: center;
+    font-size: 75px;
+    font-family: "Contrail One", cursive;
+    margin-top: -80px;
+    font-weight: 600;
+}
+.line2{
+    font-family: "Anton", sans-serif;
+    text-align: center;
+    font-size: 75px;
+    font-family: "Contrail One", cursive;
+    margin-top: -35px;
+    font-weight: 600;
+}
+.line3{
+    text-align: center;
+    font-size: 22px;
+}
+.blueHighlight{
+    color: #1E40FF;
+}
+.curlArrowImg{
+    position: absolute;
+    top: 34px;
+    right: 140px;
+}
+.curlArrowImg img{
+    height: 100px;
+}
+.stickyNoteImg img{
+    height: 157px;
+    position: absolute;
+    top: 120px;
+    left: 100px;
+
+}
+.yelowHighlight img{
+    height: 45px;
+    position: absolute;
+    top: 60px;
+    left: 340px;
+}
+.cardSection{
+    width: 70vw;
+    height: 540px;
+    /* background-color: salmon; */
+    margin: 50px auto;
+    display: flex;
+    flex-wrap: wrap;
+    flex-flow: column wrap;
+
+    /* padding: 20px; */
+}
+.cardSection .q{
+    /* background-color: lightskyblue; */
+    height: 250px;
+    width: 35vw;
+    /* border: 2px solid black; */
+    border-radius: 20px;
+    margin-left: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 0 15px rgba(141, 147, 151, 0.544);
+
+   
+}
+.card1{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.leftpart1{
+    width: 50%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.num1{
+    width: fit-content;
+    height: fit-content;
+    padding: 9px;
+    font-weight: 800;
+    font-size: 22px;
+    background-color: #1E40FF;
+    color: #fff;
+    border-radius: 10px;
+    margin-top: -20px;
+    margin-left: 7px;
+}
+.titlle1{
+    font-family: "Anton", sans-serif;
+    margin-left: 7px;
+    margin-top: 10px;
+    font-size: 22px;
+}
+.card1Img img{
+    height: 250px;
+    padding: 25px;
+}
+.linee1{
+    font-size: 20px;
+    margin-top: 5px;
+    margin-left: 7px;
+}
+.leftpart2{
+    width: 50%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.num2{
+    width: fit-content;
+    height: fit-content;
+    padding: 9px;
+    font-weight: 800;
+    font-size: 22px;
+    background-color: #1E40FF;
+    color: #fff;
+    border-radius: 10px;
+    margin-left: -185px;
+    margin-top: 15px;
+}
+.titlle2{
+    font-family: "Anton", sans-serif;
+    font-size: 22px;
+    margin-left: -80px;
+    margin-top: 10px;
+}
+.linee2{
+    font-size: 19px;
+    margin-left: 20px;
+    margin-bottom: 15px;
+    
+}
+.card2Img img{
+    height: 260px;
+    padding: 25px;
+    margin-top: -260px;
+    margin-left: 260px;
+}
+.num3{
+    width: fit-content;
+    height: fit-content;
+    padding: 9px;
+    font-weight: 800;
+    font-size: 22px;
+    background-color: #1E40FF;
+    color: #fff;
+    border-radius: 10px;
+    margin-top: 23px;
+    margin-left: 25px;
+
+}
+.titlle3{
+    font-family: "Anton", sans-serif;
+    font-size: 22px;
+    margin-top: 15px;
+    margin-left: 25px;
+}
+.linee3{
+    font-size: 20px;
+    margin-left: 25px;
+    margin-top: 5px;
+}
+.card3Img img{
+    height: 250px;
+    padding: 25px;
+    margin-top: -230px;
+    margin-left: 225px;
+}
+.num4{
+    width: fit-content;
+    height: fit-content;
+    padding: 9px;
+    font-weight: 800;
+    font-size: 22px;
+    background-color: #1E40FF;
+    color: #fff;
+    border-radius: 10px;
+    margin-top: 15px;
+    margin-left: 23px;
+}
+.titlle4{
+     font-family: "Anton", sans-serif;
+    font-size: 22px;
+    margin-top: 15px;
+    margin-left: 25px;
+}
+.linee4{
+    font-size: 20px;
+    margin-left: 25px;
+    margin-top: 5px;
+}
+.card4Img img{
+    height: 245px;
+    padding: 25px;
+    margin-top: -210px;
+    margin-left: 260px;
+}
+.thinkLine{
+     min-height:700px;
+    width: 60vw;
+    /* background-color: cornflowerblue; */
+    margin: 1px auto;
+    /* display: flex;
+    align-items: center;
+    justify-content: space-around; */
+    position: relative;
+}
+.leftThink{
+    font-size: 20px;
+    font-weight: 700;
+    padding: 15px;
+    font-family: "Comic Sans MS", "Comic Sans", cursive;
+    position: relative;
+}
+.imgone img{
+    height: 125px;
+}
+.imgone{
+    position: absolute;
+    top: -20px;
+    left: -130px;
+}
+.imgtwo{
+    position: absolute;
+    top: -15px;
+    right:320px;
+}
+.imgtwo img{
+    height: 50px;
+}
+.imgthree img{
+    height: 10px;
+}
+.imgthree{
+    position: absolute;
+    left: 500px;
+}
+
+.exploreCourse{
+    padding: 15px;
+    font-size: 27px;
+    font-family: "Anton" ,sans-serif;
+    width: fit-content;
+    letter-spacing: 1.2px;
+    font-weight: 200;
+    width: 350px; 
+    box-shadow: 12px 12px 1px rgb(0, 0, 0)
+
+}
+.rightThink{
+    position: absolute;
+    top: 0px;
+    right: -180px;
+}
+.aroww{
+    margin-left: 15px;
+}
+.whyStyle2{
+    position: absolute;
+    top: 160px;
+    right: 290px;
+}
+.whyStyle2 img{
+    height: 60px;
+}
+.explore{
+    text-align: center;
+    font-size: 20px;
+}
+.oppr{
+    text-align: center;
+    font-size: 20px;
+}
+.bh{
+    color: #1E40FF;
+    font-weight: 600;
+}
+.imgg{
+    position: absolute;
+    top: 560px;
+    right: 300px;
+}
+.imgg img{
+    height: 12px;
+}
+
+.line01{
+    font-family: "Anton", sans-serif;
+    text-align: center;
+    font-size: 95px;
+    font-family: "Contrail One", cursive;
+    margin-top: -80px;
+    font-weight: 600;
+}
+.line02{
+    font-family: "Anton", sans-serif;
+    text-align: center;
+    font-size: 95px;
+    font-family: "Contrail One", cursive;
+    margin-top: -35px;
+    font-weight: 600;
+}
+
+.section3{
+    min-height: 100vh;
+    margin-top: -50px;  
+}
+
+.boxContainer{
+    display: flex;
+    flex-direction: row;
+    margin: 10px;
+}
+
+.mainBox1{
+    padding: 20px;
+    height: 650px;
+    width: 320px;
+    border: 1px solid rgb(206, 206, 206);
+    border-radius: 10px;
+}
+.boximg1 img{
+    width:280px;
+    height: 190px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+.boxName1{
+    font-family: "Anton";
+    font-size: 40px;
+    letter-spacing: 1.55px;
+    margin-bottom: 15px;
+    margin-top: 15px;
+
+}
+.bh2{
+    color: #1E40FF;
+    display: block;
+    line-height: 0.7;
+}
+.boxtitle11{
+    font-size: 1rem;
+    font-weight:550;  
+    margin-top: 30px;
+}
+.boxtitle21{
+    font-size: 0.95rem;
+    margin-top: 15px;
+    margin-bottom: 20px;
+}
+.ts1,.hrAt1{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-right: 70px;
+}
+.box1logo{
+    height: 40px;
+    width: 60px;
+    box-shadow: 0 0 7px rgba(141, 147, 151, 0.544);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 7px;
+    border-radius: 7px;
+    padding: 2px;
+}
+.box1logo img{
+    height: 25px;
+    width: 25px;
+
+}
+.tsName , .hrName{
+    margin-top: 6px;
+    margin-bottom: 5px;
+    font-weight: 700;
+    color: rgb(79, 73, 73);
+    font-size: 13px;
+}
+.hrName{
+    margin-top: 15px;
+}
+
+
+.box1company{
+    height: 40px;
+    width: 60px;
+    box-shadow: 0 0 7px rgba(141, 147, 151, 0.544);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 7px;
+    border-radius: 7px;
+    padding: 2px;
+}
+.box1company img{
+    height: 25px;
+    width: 25px;
+    border-radius: 10px;
+}
+.mainBox2{
+    padding: 20px;
+    height: 650px;
+    width: 320px;
+    border: 1px solid rgb(206, 206, 206);
+    border-radius: 10px;
+}
+.boximg2 img{
+     width:280px;
+    height: 190px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+.boxName2{
+    font-family: "Anton";
+    font-size: 42px;
+    letter-spacing: 1.55px;
+    margin-bottom: 15px;
+}
+.purple{
+    color: #8F4EFF;
+    display: block;
+    line-height: 0.7;
+}
+
+.boxtitle12{
+    font-size: 1.1rem;
+    font-weight:550;  
+    margin-top: 25px;
+    color: rgb(47, 47, 47);
+}
+.boxtitle22{
+    font-size: 1rem;
+    margin-top: 10px;
+    margin-bottom: 15px;
+}
+.ts2,.hrAt2{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-right: 70px;
+}
+.boxContainer{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    justify-content: flex-start;
+    align-items: flex-start;
+    overflow-x: auto;   /* allows horizontal scrolling if needed */
+    padding: 20px;
+    scroll-behavior: smooth;
+}
+.boxContainer::-webkit-scrollbar{
+    display: none;
+}
+
+/* ================= MAIN BOX 3 ================= */
+
+.mainBox3{
+    padding: 20px;
+    height: 650px;
+    width: 320px;
+    border: 1px solid rgb(206, 206, 206);
+    border-radius: 10px;
+}
+
+.boximg3 img{
+    width:280px;
+    height:190px;
+    border-radius:10px;
+    margin-bottom:10px;
+}
+
+.boxName3{
+   font-family: "Anton";
+    font-size: 42px;
+    letter-spacing: 1.55px;
+    margin-bottom: 15px;
+}
+
+.boxtitle13{
+   font-size: 1.1rem;
+    font-weight:550;  
+    margin-top: 25px;
+    margin-bottom: 15px;
+    color: rgb(47, 47, 47);
+}
+.aqua{
+    color: #439288;
+    display: block;
+    line-height: 0.7;
+}
+
+.boxtitle23{
+    font-size:1rem;
+    margin-top:5px;
+    margin-bottom:20px;
+}
+
+.ts3,
+.hrAt3{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    margin-right:70px;
+}
+.tsName2 , .hrName2{
+    margin-top: 15px;
+    margin-bottom: 10px;
+    font-weight: 700;
+    color: rgb(79, 73, 73);
+    font-size: 13px;
+}
+
+/* ================= MAIN BOX 4 ================= */
+
+.mainBox4{
+    padding:20px;
+    height:650px;
+    width:320px;
+    border:1px solid rgb(206,206,206);
+    border-radius:10px;
+}
+
+.boximg4 img{
+    width:280px;
+    height:190px;
+    border-radius:10px;
+    margin-bottom:10px;
+}
+
+.boxName4{
+    font-family:"Anton";
+    font-size:40px;
+    letter-spacing:1.55px;
+    margin-bottom:15px;
+}
+.orange{
+    color: #f35921;
+    display: block;
+    line-height: 0.7;
+}
+.boxtitle14{
+    font-size:1.1rem;
+    font-weight:550;
+    margin-top:25px;
+    margin-bottom: 10px;
+
+}
+
+.boxtitle24{
+    font-size:1.05rem;
+    margin-top:15px;
+    margin-bottom:20px;
+}
+
+.ts4,
+.hrAt4{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    margin-right:70px;
+}
+
+
+/* ================= MAIN BOX 5 ================= */
+
+.mainBox5{
+    padding:20px;
+    height:650px;
+    width:320px;
+    border:1px solid #cecece;
+    border-radius:10px;
+}
+
+.boximg5 img{
+    width:280px;
+    height:190px;
+    border-radius:10px;
+    margin-bottom:10px;
+}
+
+.boxName5{
+    font-family:"Anton";
+    font-size:40px;
+    letter-spacing:1.55px;
+    margin-bottom:15px;
+}
+
+.boxtitle15{
+    font-size:1.1rem;
+    font-weight:550;
+    margin-top:25px;
+    margin-bottom: 10px;
+
+}
+.blue{
+    color: #008CFF;
+    display: block;
+    line-height: 0.7;
+}
+
+.boxtitle25{
+    font-size:1rem;
+    margin-top:5px;
+    margin-bottom:20px;
+}
+
+.ts5,
+.hrAt5{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    margin-right:70px;
+}
+
+.yellowCont{
+    display: flex;
+    background-color: #FFD600;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 15px;
+
+    
+}
+.student1 img{
+    height: 200px;
+}
+
+.txt1,.txt2{
+    font-size: 27px;
+    margin-left: -50px;
+    font-family: "Comic Relief";
+    font-weight: 600;
+}
+.startJourney{
+    padding: 10px 40px;
+    background-color: #1E40FF;
+    color: #fff;
+    font-family: "Anton";
+    letter-spacing: 2px;
+    font-size: 25px;
+    border-radius: 10px;
+    margin-right: 50px;
+}
+.section4{
+    min-height: 100vh;
+    /* background-color: #008cff49; */
+    margin-top: 80px;
+    position: relative;
+}
+.old{
+    align-items: center;
+    font-size: larger;
+    font-family: cursive;
+    background-color: #ffda21;
+    width: fit-content;
+    padding: 5px 10px;
+    align-items: center;
+    margin: 10px auto;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+.oldimg{
+    position: absolute;
+    top: -20px;
+    right: 510px;
+}
+.oldimg img{
+    height: 50px;
+}
+.prepare,.notExam{
+    font-size: 70px;
+    text-align: center;
+    font-family: "Anton";
+    letter-spacing: 3px;
+    font-weight: 300;
+    font-style: italic;
+    line-height: 90px;
+}
+.bluecolor{
+    color: #1E40FF;
+}
+.degreeMatter{
+    text-align: center;
+    margin-top: 20px;
+    font-size: larger;
+    margin-bottom: 50px;
+}
+/* ================= BEYOND CLASSROOM ================= */
+
+.beyondClassroom{
+    width: 90%;
+    height: 125px;
+    margin: 80px auto;
+    /* background: #bad3da79; */
+    background-color: #e8edf9;
+    border-radius: 22px;
+    box-shadow: 0 0 7px rgba(181, 189, 195, 0.544);
+   
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+
+    padding: 0 45px;
+    position: relative;
+}
+
+.worldimg img{
+    height: 95px;
+    margin-top: 10px;
+    margin-left: -10px;
+}
+
+/* ================= TEXT ================= */
+
+.beyondTxt{
+    flex: 1;
+    margin-left: 35px;
+}
+
+.beyondTxt p{
+    font-family: "Comic Sans MS", cursive;
+    font-size: 1.7rem;
+    font-weight: 600;
+    line-height: 1.05;
+    color: #000;
+}
+
+.beyondTxt span{
+    color: #1E40FF;
+}
+
+/* ================= BUTTON ================= */
+
+.joinMoment{
+    width: 280px;
+    height: 60px;
+
+    background: #FFD600;
+    color: #000;
+
+    border-radius: 12px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-family: "Anton", sans-serif;
+    font-size: 1.5rem;
+    letter-spacing: 1px;
+
+    cursor: pointer;
+    box-shadow: 10px 10px 0 #000;
+
+}
+
+.joinMoment i{
+    margin-left: 18px;
+    font-size: 2rem;
+}
+
+.studentNo{
+    font-size: 1rem;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-left: 20px;
+
+}
+
+.studentNo span{
+    color:#1E40FF;
+}
+
+/* ================= STUDENT IMAGES ================= */
+
+.studentJoinImg{
+    display: flex;
+    align-items: center;
+    margin-left: 35px;
+}
+
+.stImg{
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 4px solid #ffffff;
+    margin-left: -12px;
+    background: #fff;
+}
+
+.stImg:first-child{
+    margin-left: 0;
+}
+
+.stImg img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
